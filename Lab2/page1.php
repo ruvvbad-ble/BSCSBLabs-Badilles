@@ -1,6 +1,6 @@
 <?php
 $title = "Home";
-$header = "Welcome to My Portfolio";
+$header = "My Portfolio";
 ?>
 
 <!DOCTYPE html>
@@ -12,17 +12,46 @@ $header = "Welcome to My Portfolio";
 </head>
 <body>
 
-    <h1><?php echo $header; ?></h1>
+    <center>
 
-    <p>Welcome to my portfolio website. This page introduces who I am and gives a brief overview of my portfolio.</p>
+        <a href="page2.php">My Projects</a>
+        &nbsp;&nbsp;&nbsp;
+        <a href="page3.php">Contacts</a>
 
-    <img src="images/page1.jpg" alt="Home Image" width="300">
+        <br><br><br>
 
-    <br><br>
+        <h1><?php echo $header; ?></h1>
 
-    <a href="page1.php">Page 1</a>
-    <a href="page2.php">Page 2</a>
-    <a href="page3.php">Page 3</a>
+        <p>
+            Welcome to my portfolio website. This Home page provides a brief
+            introduction about me, my academic journey, the subjects I am
+            currently taking, and the other pages included in my portfolio.
+        </p>
+
+        <br>
+
+        <img src="Aboutme.jpg" alt="About Me Image" width="300">
+
+        <br><br>
+
+        <p>
+            I am Rubylin D. Badilles, currently studying at the University of
+            St. La Salle in Bacolod as a Computer Science student. Currently,
+            I am taking the following subjects:
+        </p>
+
+        <br>
+
+        GENSOC<br>
+        IRS<br>
+        Cloud-Based Application Development<br>
+        Automata Theory<br>
+        Technopreneurship<br>
+        Game Programming 2<br>
+        3D Animation<br>
+        USELF
+
+    </center>
 
 </body>
 </html>

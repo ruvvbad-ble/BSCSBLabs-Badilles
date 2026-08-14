@@ -1,6 +1,6 @@
 <?php
-$title = "My Projects";
-$header = "My Projects";
+$title = "Contacts";
+$header = "Contact Me";
 ?>
 
 <!DOCTYPE html>
@@ -12,17 +12,37 @@ $header = "My Projects";
 </head>
 <body>
 
-    <h1><?php echo $header; ?></h1>
+    <center>
 
-    <p>This page shows some of the projects I have created while studying Computer Science and learning different technologies.</p>
+        <a href="page1.php">Home</a>
+        &nbsp;&nbsp;&nbsp;
+        <a href="page2.php">My Projects</a>
 
-    <img src="images/page3.jpg" alt="Projects Image" width="300">
+        <br><br><br>
 
-    <br><br>
+        <h1><?php echo $header; ?></h1>
 
-    <a href="page1.php">Page 1</a>
-    <a href="page2.php">Page 2</a>
-    <a href="page3.php">Page 3</a>
+        <p>
+            This page provides my contact information and links where
+            you can reach me or view more of my work.
+        </p>
+
+        <br>
+
+        <img src="Contact.jpeg" alt="Contact Me" width="300">
+
+        <br><br>
+
+        <p>
+            You can contact me through the following:
+        </p>
+
+        Email: s2201468@usls.edu.ph<br>
+        GitHub: ruvvbad-ble<br>
+        Facebook: Rubylin Badilles<br>
+        Contact Number: 09940471017
+
+    </center>
 
 </body>
 </html>
