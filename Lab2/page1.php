@@ -4,54 +4,47 @@ $header = "My Portfolio";
 ?>
 
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title><?php echo $title; ?></title>
-</head>
-<body>
+<html>
+    <head>
+        <title><?php echo $title; ?></title>
+    </head>
 
-    <center>
+    <body>
+        <center>
 
-        <a href="page2.php">My Projects</a>
-        &nbsp;&nbsp;&nbsp;
-        <a href="page3.php">Contacts</a>
+            <a href="page2.php">My Projects</a>
+            &nbsp;&nbsp;&nbsp;
+            <a href="page3.php">Contacts</a>
 
-        <br><br><br>
+            <h1><?php echo $header; ?></h1>
 
-        <h1><?php echo $header; ?></h1>
+            <p>
+                Hi! Welcome to my portfolio. This website contains some
+                information about me, my projects, and my contact details.
+            </p>
 
-        <p>
-            Welcome to my portfolio website. This Home page provides a brief
-            introduction about me, my academic journey, the subjects I am
-            currently taking, and the other pages included in my portfolio.
-        </p>
+            <img src="Aboutme.jpg" alt="About Me" width="300">
 
-        <br>
+            <p>
+                My name is Rubylin D. Badilles. I am a Computer Science
+                student at the University of St. La Salle in Bacolod.
+                I am interested in programming, game development, and
+                creating different technology projects.
+            </p>
 
-        <img src="Aboutme.jpg" alt="About Me Image" width="300">
+            <p>
+                Some of the subjects I am currently taking are:
+            </p>
 
-        <br><br>
+            GENSOC<br>
+            IRS<br>
+            Cloud-Based Application Development<br>
+            Automata Theory<br>
+            Technopreneurship<br>
+            Game Programming 2<br>
+            3D Animation<br>
+            USELF
 
-        <p>
-            I am Rubylin D. Badilles, currently studying at the University of
-            St. La Salle in Bacolod as a Computer Science student. Currently,
-            I am taking the following subjects:
-        </p>
-
-        <br>
-
-        GENSOC<br>
-        IRS<br>
-        Cloud-Based Application Development<br>
-        Automata Theory<br>
-        Technopreneurship<br>
-        Game Programming 2<br>
-        3D Animation<br>
-        USELF
-
-    </center>
-
-</body>
+        </center>
+    </body>
 </html>

@@ -1,88 +1,74 @@
 <?php
 $title = "My Projects";
 $header = "My Projects";
+
+$project1 = "School's Out";
+$project2 = "AI Research Proposal";
+$project3 = "ContinuGov";
 ?>
 
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title><?php echo $title; ?></title>
-</head>
-<body>
+<html>
+    <head>
+        <title><?php echo $title; ?></title>
+    </head>
 
-    <center>
+    <body>
+        <center>
 
-        <a href="page1.php">Home</a>
-        &nbsp;&nbsp;&nbsp;
-        <a href="page3.php">Contacts</a>
+            <a href="page1.php">Home</a>
+            &nbsp;&nbsp;&nbsp;
+            <a href="page3.php">Contacts</a>
 
-        <br><br><br>
+            <h1><?php echo $header; ?></h1>
 
-        <h1><?php echo $header; ?></h1>
+            <p>
+                These are some of the projects that I have worked on as a
+                Computer Science student. I worked on different projects
+                involving games, AI, and web development.
+            </p>
 
-        <p>
-            This page showcases some of the projects I have worked on as a
-            Computer Science student. These projects allowed me to practice
-            programming, game development, artificial intelligence, and
-            web development.
-        </p>
-
-        <br>
-
-        <table align="center" border="1" cellpadding="15">
-            <tr>
-
-                <td>
-                    <center>
+            <table border="1" cellpadding="10">
+                <tr>
+                    <td>
                         <h2>Project 1</h2>
-                        <h3>School's Out</h3>
+                        <h3><?php echo $project1; ?></h3>
 
                         <p>
-                            Developed a 2D pixel adventure game using Unity.
-                            <br><br>
-                            Designed game assets and implemented gameplay
-                            mechanics in C#.
+                            This is a 2D pixel adventure game that I made
+                            using Unity and C#.
                         </p>
-                        <img src="Project1.png" alt="My Projects" width="300">
-                    </center>
-                </td>
 
-                <td>
-                    <center>
+                        <img src="Project1.png" alt="School's Out" width="250">
+                    </td>
+
+                    <td>
                         <h2>Project 2</h2>
-                        <h3>AI Research Proposal</h3>
+                        <h3><?php echo $project2; ?></h3>
 
                         <p>
-                            Proposed an AI-powered system to guide users
-                            through the research process.
+                            This project is an AI research proposal that
+                            focuses on using AI to help with research.
                         </p>
-                        <img src="Project2.png" alt="My Projects" width="300">
 
-                    </center>
-                </td>
+                        <img src="Project2.png" alt="AI Research Proposal" width="250">
+                    </td>
 
-                <td>
-                    <center>
+                    <td>
                         <h2>Project 3</h2>
-                        <h3>ContinuGov</h3>
+                        <h3><?php echo $project3; ?></h3>
 
                         <p>
-                            Developed an offline-first web application prototype.
-                            <br><br>
-                            Built UI components and collaborated using
-                            Git and GitHub.
+                            This is an offline-first web application project.
+                            I worked on the interface and used GitHub for
+                            collaboration.
                         </p>
-                        <img src="Project3.jpeg" alt="My Projects" width="300">
-                    </center>
-                </td>
 
-            </tr>
-        </table>
+                        <img src="Project3.jpeg" alt="ContinuGov" width="250">
+                    </td>
+                </tr>
+            </table>
 
-        <br><br>
-
-    </center>
-</body>
+        </center>
+    </body>
 </html>

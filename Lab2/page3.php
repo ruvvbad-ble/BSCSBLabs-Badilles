@@ -1,48 +1,43 @@
 <?php
 $title = "Contacts";
 $header = "Contact Me";
+
+$email = "s2201468@usls.edu.ph";
+$github = "ruvvbad-ble";
+$facebook = "Rubylin Badilles";
+$contact = "09940471017";
 ?>
 
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title><?php echo $title; ?></title>
-</head>
-<body>
+<html>
+    <head>
+        <title><?php echo $title; ?></title>
+    </head>
 
-    <center>
+    <body>
+        <center>
 
-        <a href="page1.php">Home</a>
-        &nbsp;&nbsp;&nbsp;
-        <a href="page2.php">My Projects</a>
+            <a href="page1.php">Home</a>
+            &nbsp;&nbsp;&nbsp;
+            <a href="page2.php">My Projects</a>
 
-        <br><br><br>
+            <h1><?php echo $header; ?></h1>
 
-        <h1><?php echo $header; ?></h1>
+            <p>
+                You can find my contact information below. You can also
+                visit my GitHub and Facebook to see more about me and
+                my work.
+            </p>
 
-        <p>
-            This page provides my contact information and links where
-            you can reach me or view more of my work.
-        </p>
+            <img src="Contact.jpeg" alt="Contact Me" width="300">
 
-        <br>
+            <p>
+                Email: <?php echo $email; ?><br>
+                GitHub: <?php echo $github; ?><br>
+                Facebook: <?php echo $facebook; ?><br>
+                Contact Number: <?php echo $contact; ?>
+            </p>
 
-        <img src="Contact.jpeg" alt="Contact Me" width="300">
-
-        <br><br>
-
-        <p>
-            You can contact me through the following:
-        </p>
-
-        Email: s2201468@usls.edu.ph<br>
-        GitHub: ruvvbad-ble<br>
-        Facebook: Rubylin Badilles<br>
-        Contact Number: 09940471017
-
-    </center>
-
-</body>
+        </center>
+    </body>
 </html>
